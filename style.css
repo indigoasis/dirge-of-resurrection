@@ -1,0 +1,122 @@
+/*General*/
+a {
+  color:#E2E619;
+  position:relative;
+  transition:color .3s ease-in-out;
+  text-decoration:none;
+}
+
+a:hover {
+  color:red;
+  transition:color .3s ease-in-out;
+}
+
+a::before {
+  content:'';
+  position:absolute;
+  width:100%;
+  height:10%;
+  border-radius:100%;
+  background-color:red;
+  bottom:0;
+  left:0;
+  transform-origin:right;
+  transform:scaleX(0);
+  transition:transform .3s ease-in-out;
+}
+
+a:hover::before {
+  color:#E2E619;
+  cursor:pointer;
+  text-decoration:none;
+  transform-origin:left;
+  transform:scaleX(1.0);
+}
+
+ul {
+	list-style-type:none;
+}
+
+li.bottom a {
+	color:red;
+	float:right;
+}
+
+nav {
+	font-family:IM Fell English SC;
+	top:0;
+	position:sticky;
+	margin-left:-30px;
+	margin-top:-60px;
+	float:none;
+	display:inline-block;
+	width:100%;
+	padding-right:38px;
+}
+
+html.index {
+	background: #690000;
+	background: linear-gradient(90deg, rgba(105, 0, 0, 1) 0%, rgba(0, 0, 0, 1) 20%, rgba(0, 0, 0, 1) 80%, rgba(105, 0, 0, 1) 100%);
+	color:white;
+	background-attachment:fixed;
+}
+
+input {
+	font-family:Castoro Titling;
+	font-size:4vmin;
+	color:#BEBBBB;
+	background-color:#0E1116;
+	font-size:25px;
+	margin-bottom:20px;
+	position:relative;
+	height:50px;
+	transition:.2s ease-in-out;
+	margin-left:auto;
+	margin-right:auto;
+	display:block;
+	max-width:auto;
+	min-width:50%;
+	border:3px solid;
+  	border-radius:20px;
+}
+
+input:hover {
+	color:white;
+	transition:.2s ease-in-out;
+  	cursor:pointer;
+}
+
+h1 {
+	font-family:IM Fell English SC;
+	font-size:8vmin;
+	text-align:center;
+	margin-bottom:-20px;
+}
+
+h2 {
+	font-family:Castoro Titling;
+	font-size:5vmin;
+	text-align:center;
+}
+
+h3 {
+	font-family:Lancelot;
+	font-size:5vmin;
+	text-align:center;
+	text-decoration:underline;
+}
+
+section {
+	font-family:Lancelot;
+	font-size:4vmin;
+	margin-left:20%;
+	margin-right:20%;
+}
+
+footer {
+	font-family:IM Fell English SC;
+	float:right;
+	text-align:right;
+	font-size:3vmin;
+	padding-right:10px;
+}
